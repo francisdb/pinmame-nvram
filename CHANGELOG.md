@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.7](https://github.com/francisdb/pinmame-nvram/compare/v0.5.6...v0.5.7) - 2026-12-03
+
+### Other
+
+- *(deps)* bump pinball-memory-maps from `e40060f` to `62075eb` ([#206](https://github.com/francisdb/pinmame-nvram/pull/206))
+- *(deps)* bump pinball-memory-maps from `d391bc4` to `e40060f` ([#204](https://github.com/francisdb/pinmame-nvram/pull/204))
+
 ## [0.5.6](https://github.com/francisdb/pinmame-nvram/compare/v0.5.5...v0.5.6) - 2026-11-22
 
 ### Other
