@@ -2,3 +2,4 @@
 	path = pinball-memory-maps
 	url = https://github.com/tomlogic/pinball-memory-maps.git
 	update = merge
+	branch = main
