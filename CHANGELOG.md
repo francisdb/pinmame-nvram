@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.8](https://github.com/francisdb/pinmame-nvram/compare/v0.5.7...v0.5.8) - 2026-12-15
+
+### Other
+
+- *(deps)* update walkdir requirement from 2.5.0 to 3.1.0 ([#212](https://github.com/francisdb/pinmame-nvram/pull/212))
+
 ## [0.5.7](https://github.com/francisdb/pinmame-nvram/compare/v0.5.6...v0.5.7) - 2026-12-11
 
 ### Other
